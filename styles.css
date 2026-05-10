@@ -1,0 +1,128 @@
+/* styles.css - WD4E Intro to CSS3 - Homework 2 */
+
+/* ── Body ── */
+body {
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 18px;
+    margin: 0;
+    padding: 0;
+}
+
+/* ── Header ── */
+header {
+    background-color: #1a3a5c;
+    color: #ffffff;
+    padding: 20px 30px;
+}
+
+/* ── Step 4: Nav - inline-block, width ~80% ── */
+nav {
+    background-color: #2e6da4;
+    padding: 10px 30px;
+    display: inline-block;
+    width: 80%;
+}
+
+/* ── Step 3: Old li rule commented out ──
+li {
+    display: inline-block;
+    width: 120px;
+}
+*/
+
+/* ── Step 5: Descendant selector - only img inside nav ── */
+nav img {
+    width: 10%;
+}
+
+/* ── Main ── */
+main {
+    background-color: #f5f0e8;
+    font-size: 1.1em;
+    padding: 30px;
+}
+
+/* ── Footer ── */
+footer {
+    background-color: #1a3a5c;
+    color: #ffffff;
+    padding: 15px 30px;
+    text-align: center;
+}
+
+/* ── H1 ── */
+h1 {
+    text-align: center;
+    font-family: "Palatino Linotype", Palatino, "Book Antiqua", serif;
+    color: #ffffff;
+}
+
+/* ── Paragraph ── */
+p {
+    line-height: 1.8;
+}
+
+/* ── H2 ── */
+h2 {
+    color: #1a3a5c;
+    font-family: "Palatino Linotype", Palatino, "Book Antiqua", serif;
+}
+
+/* ── Nav links ── */
+nav a {
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 1em;
+    padding: 5px 10px;
+}
+
+nav a:hover {
+    text-decoration: underline;
+    color: #cce0f5;
+}
+
+/* ── Footer paragraph ── */
+footer p {
+    color: #ffffff;
+    margin: 5px 0;
+}
+
+/* ── Step 2: Skip to Main Content link (accessibility) ── */
+.skip-link {
+    position: absolute;
+    top: -40px;
+    left: 0;
+    background-color: #1a3a5c;
+    color: #ffffff;
+    padding: 8px 16px;
+    text-decoration: none;
+    font-size: 1em;
+    z-index: 1000;
+}
+
+.skip-link:focus {
+    top: 0;
+}
+
+/* ── Step 6: Grid class - two columns ~40% each ── */
+.grid {
+    display: grid;
+    grid-template-columns: 40% 40%;
+    justify-content: center;
+    align-items: start;
+    row-gap: 20px;
+    padding: 10px;
+}
+
+/* ── Step 7: Images inside .grid only ── */
+.grid img {
+    width: 100%;
+}
+
+/* ── Step 9: Flex class ── */
+.flex {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    padding: 10px;
+}
